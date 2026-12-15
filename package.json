@@ -1,0 +1,10 @@
+{
+  "name": "profile-cards",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "sharp": "0.33.5",
+    "simple-icons": "13.21.0",
+    "subset-font": "2.9.0"
+  }
+}
