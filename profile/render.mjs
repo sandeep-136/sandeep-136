@@ -1,4 +1,4 @@
-// Draws every profile card twice (light and dark) into profile/cards/ and writes README.md.
+// Draws every profile card twice (light and dark) into profile/cards/ and writes README.MD.
 // Cards are plain SVG with CSS keyframes inside, because a README can only show images.
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -541,5 +541,5 @@ ${config.links.map((l, i) => `<a href="${l.url}">${pic(`link-${i + 1}`, "23%", l
 
 ${pic("footer", "100%", "Footer")}
 `;
-writeFileSync(join(root, "README.md"), readme);
-console.log(`Wrote ${Object.keys(files).length} cards and README.md${sample ? " (sample data)" : ""}.`);
+writeFileSync(join(root, "README.MD"), readme);
+console.log(`Wrote ${Object.keys(files).length} cards and README.MD${sample ? " (sample data)" : ""}.`);
