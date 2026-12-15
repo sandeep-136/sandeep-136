@@ -20,7 +20,7 @@ What I have actually used, and where it shows up in the repositories:
 
 **Front end** — React with Vite (inkwell, briefly, game-2048), plain JavaScript against browser APIs (paisa with IndexedDB, wordfix with ES modules), three.js (portfolio-3d).
 
-**Tooling and testing** — pytest (ascent: 170 tests; wordfix; anomalylens), vitest (inkwell, briefly, game-2048), Node's test runner (paisa), git, GitHub Actions and GitHub Pages, Render and Vercel deployments.
+**Tooling and testing** — pytest (ascent: 170 tests; wordfix; anomalylens), vitest (inkwell, briefly, game-2048), Node's test runner (paisa), git, GitHub Actions and GitHub Pages, Render deployments.
 
 ## Selected projects
 
