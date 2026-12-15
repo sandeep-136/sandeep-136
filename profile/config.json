@@ -1,0 +1,106 @@
+{
+  "username": "sandeep-136",
+  "shortName": "SANDEEP SAGAR",
+  "role": "AI/ML in Python, full-stack when the model needs a UI",
+  "location": "BENGALURU, INDIA",
+  "about": [
+    {
+      "message": "Pagepulse: a pageviews pipeline that runs itself daily",
+      "date": "2026-12-15"
+    },
+    {
+      "message": "Learning retrieval and calibration from the maths up",
+      "date": "2026-12-10"
+    },
+    {
+      "message": "Shipped Wordfix and Relaybox, Ascent past 170 tests",
+      "date": "2026-12-04"
+    },
+    {
+      "message": "Started building one project a day",
+      "date": "2026-11-17"
+    }
+  ],
+  "stack": [
+    "Python",
+    "JavaScript",
+    "FastAPI",
+    "SQLite",
+    "PostgreSQL",
+    "React",
+    "Node.js",
+    "Express",
+    "Docker",
+    "GitHub Actions",
+    "pytest",
+    "NumPy",
+    "scikit-learn",
+    "three.js",
+    "Git",
+    "Linux"
+  ],
+  "projects": [
+    {
+      "name": "wordfix",
+      "url": "https://github.com/sandeep-136/wordfix",
+      "description": "Spelling corrector and next-word predictor in the browser",
+      "language": "Python",
+      "tags": [
+        "NLP",
+        "JavaScript"
+      ]
+    },
+    {
+      "name": "pagepulse",
+      "url": "https://github.com/sandeep-136/pagepulse",
+      "description": "Daily Wikipedia attention on twelve AI and software topics",
+      "language": "Python",
+      "tags": [
+        "Data",
+        "Actions"
+      ]
+    },
+    {
+      "name": "ascent",
+      "url": "https://github.com/sandeep-136/ascent",
+      "description": "A career agent that plans the day and says why",
+      "language": "Python",
+      "tags": [
+        "FastAPI",
+        "SQLite"
+      ]
+    },
+    {
+      "name": "rankwise",
+      "url": "https://github.com/sandeep-136/rankwise",
+      "description": "Four retrieval methods written from scratch, scored",
+      "language": "Python",
+      "tags": [
+        "IR",
+        "FastAPI"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/sandeep-136"
+    },
+    {
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/sandeep-sagar-04346230a"
+    },
+    {
+      "label": "Portfolio",
+      "icon": "vercel",
+      "url": "https://portfolio-3d-pyzb.onrender.com/"
+    },
+    {
+      "label": "Email",
+      "icon": "gmail",
+      "url": "mailto:sandeepsagarsagar37@gmail.com"
+    }
+  ]
+}
