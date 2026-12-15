@@ -8,6 +8,20 @@ Final-year B.E. Computer Science and Engineering student at HKBK College of Engi
 
 Retrieval, tokenisation, calibration and forecasting in Python, plus the parts that make a model an actual product: an API, a database, a job that runs on its own, tests that gate a deploy, and a page someone can open on a phone. Most of what is below has a live demo.
 
+## Skills
+
+What I have actually used, and where it shows up in the repositories:
+
+**Languages** — Python (most of the repositories, most recently wordfix, rankwise and ascent), JavaScript (portfolio-3d, paisa, inkwell, the relaybox UI), SQL (SQLite in ascent, relaybox and shortly; PostgreSQL in placement-tracker), HTML and CSS (the browser projects).
+
+**Machine learning and NLP** — retrieval and ranking written from scratch (rankwise: TF-IDF, BM25, LSA, reciprocal rank fusion), tokenisation (subword: byte-level BPE), language modelling (wordfix: unigram and bigram probabilities with smoothing), calibration and evaluation (calibra: reliability diagrams, ECE, temperature, Platt and isotonic), forecasting with a rolling-origin backtest (demandcast), drift and anomaly detection (driftwatch, anomalylens), near-duplicate detection (dedupelens), active learning (labelbudget), scikit-learn (ticketsort, fake-job-detector), pandas (fake-job-detector), NumPy throughout.
+
+**Backend and data** — FastAPI (rankwise, ascent, relaybox and the analysis apps), SQLite with hand-written schemas and migrations (ascent, relaybox), pydantic request models (ascent, relaybox), HMAC signatures, hashed API keys, per-key rate limiting and ETag caching (relaybox), retry queues and background workers (relaybox), scheduled pipelines on GitHub Actions (internship-radar, degree-days), Docker and docker compose (relaybox, ascent), Turso/libSQL (ascent), Express (folio, devtoolbox, placement-tracker).
+
+**Front end** — React with Vite (inkwell, briefly, game-2048), plain JavaScript against browser APIs (paisa with IndexedDB, wordfix with ES modules), three.js (portfolio-3d).
+
+**Tooling and testing** — pytest (ascent: 170 tests; wordfix; anomalylens), vitest (inkwell, briefly, game-2048), Node's test runner (paisa), git, GitHub Actions and GitHub Pages, Render and Vercel deployments.
+
 ## Selected projects
 
 | Project | What it does | Stack |
