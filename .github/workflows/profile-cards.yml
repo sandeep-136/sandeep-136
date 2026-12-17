@@ -1,0 +1,41 @@
+name: Profile cards
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "profile/**"
+      - "!profile/cards/**"
+
+permissions:
+  contents: write
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm ci
+      - name: Fetch my GitHub numbers
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node profile/fetch.mjs
+      - name: Draw the cards
+        run: node profile/render.mjs
+      - name: Commit if anything changed
+        run: |
+          git config user.name "profile-cards"
+          git config user.email "actions@users.noreply.github.com"
+          git add README.MD profile/cards profile/data 2>/dev/null || true
+          git add -f profile/data/github.json 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "nothing changed"
+          else
+            git commit -m "profile: refresh cards"
+            git push
+          fi
