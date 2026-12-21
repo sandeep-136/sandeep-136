@@ -1,5 +1,7 @@
 # SANDEEP SAGAR
 
+**[Download my resume (PDF)](https://portfolio-3d-pyzb.onrender.com/assets/resume.pdf)**
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg">
   <img src="profile/cards/header-light.svg" width="100%" alt="SANDEEP SAGAR: photo and name drawn as contribution squares">
